@@ -1,0 +1,6 @@
+django
+pymongo
+pdfplumber
+python-docx
+google-genai
+python-dotenv
