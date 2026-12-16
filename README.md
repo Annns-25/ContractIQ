@@ -11,6 +11,5 @@ Django + MongoDB + Gemini AI contract risk analyzer.
 3. Copy .env.example to .env and paste your Gemini key into GEMINI_API_KEY.
 4. python manage.py migrate
 5. python manage.py runserver
-6. Open http://127.0.0.1:8000/
 
 Never upload your .env file to GitHub (.gitignore already blocks it).
