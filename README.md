@@ -12,4 +12,3 @@ Django + MongoDB + Gemini AI contract risk analyzer.
 4. python manage.py migrate
 5. python manage.py runserver
 
-Never upload your .env file to GitHub (.gitignore already blocks it).
